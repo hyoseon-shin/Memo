@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright-mcp": {
+      "command": "npx",
+      "args": ["@playwright/mcp@0.0.32"]
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@2.1.4"]
+    },
+    "supabase": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=mjyjrgtovdvgudylpzai&features=docs%2Caccount%2Cdatabase%2Cdevelopment"
+    }
+  }
+}
